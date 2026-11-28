@@ -1,4 +1,4 @@
-# EURUS Old System PCB
+# Wind turbine PCB control board
 
 >  
 > This repository contains the **public-facing visual documentation** only: board renders, routing views, schematic preview, and a full system explanation.  
