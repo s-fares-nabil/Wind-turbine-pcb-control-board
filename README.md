@@ -1,8 +1,5 @@
 # Wind Turbine Control & Power Management PCB
 
->  
-> This repository contains the **public-facing visual documentation** only: board renders, routing views, schematic preview, and a full system explanation.  
-> The KiCad source project files (`.kicad_pcb`, `.kicad_sch`, `.kicad_pro`) are intentionally **not** published here.
 
 ---
 
